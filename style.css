@@ -74,8 +74,10 @@
  	transition: width 0.3s;
  }
 
- nav a:hover::after {
- 	width: 100%;
+ @media (min-width: 769px) {
+ 	nav a:hover::after {
+ 		width: 100%;
+ 	}
  }
 
  .menu-icon {
